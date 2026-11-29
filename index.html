@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UFT-8">
+        <title>アクティブイングリッシュ小テストchapter5</title>
+    </head>
+    <body>
+        <h1>アクティブイングリッシュ小テストchapter5\</h1>
+        <!--一文目(1)-->
+       <p>According to an old <label>(1)<input type="text" id="proverb"></label> ,there is nothing new under the sun.</p>    
+        <p id="output1"></p>
+        <button onclick="getInputValue1()">一問目答え合わせ</button>
+        <!--二文目(2)-->
+        <p>Often what we consider new is simply a <label>(2)<input type="text" id="repackaging"></label>of sonmething old . </p>    
+        <p id="output2"></p>
+        <button onclick="getInputValue2()">二問目答え合わせ</button>
+        <!--三文目(3)-->
+        <p>For example,people have been <label>(3)<input type="text" id="recycling"></label> old glass for more than 1600 years. </p>    
+        <p id="output3"></p>
+        <button onclick="getInputValue3()">三問目答え合わせ</button>
+        <!--5文目(4)-->
+        <p>Natural <label>(4)<input type="text" id="medications"></label>made from plants and flowers are nothing new. </p> 
+        <p id="output4"></p>
+        <button onclick="getInputValue4()">四問目答え合わせ</button>
+        <!--5文目(5)-->
+        <p> Ancient Greek and Roman physicians<label>(5)<input type="text" id="urged"></label> plants to eat vegetables__just like the <label>(6)<input type="text" id="doctors"> today.</p>    
+        <p id="output5"></p>
+        <button onclick="getInputValue5()">五問目答え合わせ</button>
+         <p id="output6"></p>
+        <button onclick="getInputValue6()">六問目答え合わせ</button>
+        <p id="output7"></p>
+       <!--六文目(6),(7)-->
+        <p> Vertical gardens add beauty to modern cities because they create green <label>(7)<input type="text" id="spoces"></label> in <label>(8)<input type="text" id="limited"> areas.</p>
+        <button onclick="getInputValue7()">七問目答え合わせ</button>
+        <p id="output8"></p>
+        <button onclick="getInputValue8()">八問目答え合わせ</button>
+        <!--七文目(9)-->
+        <p>The most famous vertical garden was built many <label>(9)<input type="text" id="centuries"></label> ago by King Nebuchadnezzar of Mesopotamia. </p>    
+        <p id="output9"></p>
+        <button onclick="getInputValue9()">九問目答え合わせ</button>
+        <!--三文目(3)-->
+        <p>Visitors to his kingdom admired the magnificent "Hanging Garden of Babylon".</p>    
+        <!--八文目(9),(10)-->
+        <p> So clearly there's some <label>(10)<input type="text" id="truth">in the proverb that there's nothing__well, almost nothing__new under the sun.</label> </p>    
+        <p id="output10"></p>
+        <button onclick="getInputValue10()">十問目答え合わせ</button>
+        
+        <script>
+
+         // alert("javascript") 
+          //一問目ボタン他 
+        function getInputValue1(){
+
+            //document.addEventListener("keydown",(event)=>{
+                //if(event.key=="Enter"){
+
+                    try {
+                        const inputElement = document.getElementById("proverb");
+                        // 入力値を取得
+                        const value = inputElement.value;
+
+                        
+                        // 入力チェック（空文字の場合）
+                        if (value.trim() == "") {
+                            document.getElementById("output1").textContent = "入力が空です。";
+                            return;
+                        } else if(value.trim()=="proverb"){
+                            //正解の場合の表示
+                            document.getElementById("output1").textContent = `〇正解！`;
+                        }else{
+                            document.getElementById("output1").textContent = `正解: proverb`;
+                            alert("残念！もう一度");
+                        }       
+                    }               
+                    catch (error) {
+                        console.error("値取得中にエラーが発生しました:", error);
+                    }
+                //}
+
+        
+            //})
+        } 
+        //一問目Enter
+        document.getElementById("proverb").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+    //e.preventDefault();   // フォーム送信を防ぐ（必要なら）
+                getInputValue1();             // ← ここで関数を呼ぶ
+            }
+        });
+        
+        //二問目ボタン他 
+        function getInputValue2(){
+            try {
+        const inputElement = document.getElementById("repackaging");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output2").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="repackaging"){
+            document.getElementById("output2").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output2").textContent = `正解: repackaging`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+        //二問目Enter
+        document.getElementById("repackaging").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+    //e.preventDefault();   // フォーム送信を防ぐ（必要なら）
+                getInputValue2();             // ← ここで関数を呼ぶ
+            }
+        });
+
+        //三問目ボタン他 
+        function getInputValue3(){
+            try {
+        const inputElement = document.getElementById("recycling");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output3").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="recycling"){
+            document.getElementById("output3").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output3").textContent = `正解: recycling`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+//三問目Enter
+        document.getElementById("recycling").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+    //e.preventDefault();   // フォーム送信を防ぐ（必要なら）
+                getInputValue3();             // ← ここで関数を呼ぶ
+            }
+        });
+
+        //四問目ボタン他
+        function getInputValue4(){
+            try {
+        const inputElement = document.getElementById("medications");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output4").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="medications"){
+            document.getElementById("output4").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output4").textContent = `正解: medications`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+        //四問目Enter
+        document.getElementById("medications").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+    //e.preventDefault();   // フォーム送信を防ぐ（必要なら）
+                getInputValue4();             // ← ここで関数を呼ぶ
+            }
+        });
+
+        //五問目ボタン他
+        function getInputValue5(){
+            try {
+        const inputElement = document.getElementById("urged");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output5").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="urged"){
+            document.getElementById("output5").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output5").textContent = `正解: urged`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+        //五問目Enter
+        document.getElementById("urged").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue5();             // ← ここで関数を呼ぶ
+            }
+        });        
+
+        //六問目ボタンJs
+        function getInputValue6(){
+            try {
+        const inputElement = document.getElementById("doctors");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output6").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="doctors"){
+            document.getElementById("output6").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output6").textContent = `正解: doctors`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+        //六問目Enter
+        document.getElementById("doctors").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue6();             // ← ここで関数を呼ぶ
+            }
+        });                      
+
+        //七問目ボタン
+        function getInputValue7(){
+            try {
+        const inputElement = document.getElementById("spaces");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output7").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="spaces"){
+            document.getElementById("output7").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output7").textContent = `正解: spaces`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+       //七問目Enter
+        document.getElementById("spaces").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue7();             // ← ここで関数を呼ぶ
+            }
+        });                
+
+        //八問目ボタン
+        function getInputValue8(){
+            try {
+        const inputElement = document.getElementById("limited");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output8").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="limited"){
+            document.getElementById("output8").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output8").textContent = `正解: limited`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+       //八問目Enter
+        document.getElementById("limited").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue8();             // ← ここで関数を呼ぶ
+            }
+        });        
+        
+        //九問目ボタン
+        function getInputValue9(){
+            try {
+        const inputElement = document.getElementById("centuries");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output9").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="centuries"){
+            document.getElementById("output9").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output9").textContent = `正解: centuries`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+       //九問目Enter
+        document.getElementById("centuries").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue9();             // ← ここで関数を呼ぶ
+            }
+        });        
+        
+        //十問目
+        function getInputValue10(){
+            try {
+        const inputElement = document.getElementById("truth");
+        // 入力値を取得
+        const value = inputElement.value;
+        // 入力チェック（空文字の場合）
+        if (value.trim() == "") {
+            document.getElementById("output10").textContent = "入力が空です。";
+            return;
+        }
+        // 値を表示
+       else if(value.trim()=="truth"){
+            document.getElementById("output10").textContent = `〇正解！`;
+        }else{
+            document.getElementById("output10").textContent = `正解: truth`;
+            alert("残念！もう一度");
+        }
+    }catch (error) {
+        console.error("値取得中にエラーが発生しました:", error);
+    }
+}
+       //十問目Enter
+        document.getElementById("truth").addEventListener("keydown", (event) => {
+            if (event.key == "Enter") {
+                getInputValue10();             // ← ここで関数を呼ぶ
+            }
+        });        
+
+
+        </script>
+    </body>
+</html>
